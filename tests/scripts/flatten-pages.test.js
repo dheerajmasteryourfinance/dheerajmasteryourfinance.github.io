@@ -9,7 +9,8 @@ describe('flatName', () => {
     expect(flatName('index.html')).toBe('index.html');
     expect(flatName('404.html')).toBe('404.html');
     expect(flatName('features/index.html')).toBe('features.html');
-    expect(flatName('docs/index.html')).toBe('docs.html');
+    expect(flatName('docs/index.html')).toBe('guides.html');
+    expect(flatName('nl/docs/index.html')).toBe('nl/guides.html');
     expect(flatName('docs/forms-and-leads/index.html')).toBe('docs-forms-and-leads.html');
   });
   it('keeps Dutch pages one level under nl/', () => {
@@ -30,7 +31,7 @@ describe('rewriteRoutes', () => {
   ]);
   it('maps routes to clean flat URLs', () => {
     expect(map.get('/docs/forms-and-leads/')).toBe('/docs-forms-and-leads');
-    expect(map.get('/nl/docs/')).toBe('/nl/docs');
+    expect(map.get('/nl/docs/')).toBe('/nl/guides');
     expect(map.get('/')).toBeUndefined();
     expect(map.get('/nl/')).toBeUndefined();
   });
@@ -46,9 +47,9 @@ describe('rewriteRoutes', () => {
     const out = rewriteRoutes(src, map);
     expect(out).toContain('href="/docs-forms-and-leads"');
     expect(out).toContain('href="/features#a"');
-    expect(out).toContain('href="https://webgnr.com/nl/docs"');
+    expect(out).toContain('href="https://webgnr.com/nl/guides"');
     expect(out).toContain('{"url":"/docs-forms-and-leads"}');
-    expect(out).toContain('<loc>https://webgnr.com/docs</loc>');
+    expect(out).toContain('<loc>https://webgnr.com/guides</loc>');
     expect(out).toContain('href="/"');
     expect(out).toContain('href="/nl/"');
     expect(out).toContain('href="/_astro/x.css"');

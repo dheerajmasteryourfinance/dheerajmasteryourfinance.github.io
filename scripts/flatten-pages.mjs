@@ -5,13 +5,17 @@
 
 const SITE = 'https://webgnr.com';
 
+// The app answers /docs with its own API page, so the docs home is published as /guides.
+const RENAMED = { docs: 'guides' };
+
 /** New stored path for a built file. Anything that is not a folder-style page is returned unchanged. */
 export function flatName(path) {
   if (!path.endsWith('/index.html')) return path;
   const parts = path.slice(0, -'/index.html'.length).split('/');
   const lang = parts[0] === 'nl' ? parts.shift() : null;
   if (parts.length === 0) return `${lang}/index.html`;
-  const flat = `${parts.join('-')}.html`;
+  const name = parts.join('-');
+  const flat = `${RENAMED[name] ?? name}.html`;
   return lang ? `${lang}/${flat}` : flat;
 }
 
