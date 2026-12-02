@@ -105,6 +105,11 @@ const strip = EXAMPLES.filter((e) => e.id !== 'greenleaf');
   </section>
 </Base>
 
+<script>
+  import { showFormStatus } from '../../scripts/form-status.ts';
+  showFormStatus();
+</script>
+
 <style>
   :global(main) > section { margin-top: 72px; }
   :global(main) > section.c-about { margin-top: 48px; position: relative; }

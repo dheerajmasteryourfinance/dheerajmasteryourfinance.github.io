@@ -101,6 +101,11 @@ const check = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24
   </section>
 </Base>
 
+<script>
+  import { showFormStatus } from '../../scripts/form-status.ts';
+  showFormStatus();
+</script>
+
 <style>
   /* <main> lives in the Base layout, so it needs :global() for these rules to match. */
   :global(main) > section { margin-top: 72px; }
