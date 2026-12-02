@@ -46,7 +46,9 @@ const en = {
     eyebrow: '04 · Search and analytics',
     title: 'Be found, then see what works.',
     cards: [
+      { t: 'Search basics', p: 'Your pages get canonical addresses and social-sharing tags, and your site gets a sitemap and a robots file. Anything you add yourself is kept.' },
       { t: 'Analytics', p: 'Visits, sign-ups and email results, only after visitors consent.' },
+      { t: 'Email reports', p: 'See what each campaign sent, delivered, opened and clicked, with open and click rates.' },
     ],
   },
   domains: {
@@ -63,6 +65,12 @@ const en = {
     more: 'Read the guides →',
     alt: 'The editor’s Translate dialog, with a language to translate the page into selected',
     list: [['EN', 'English', 'English'], ['NL', 'Nederlands', 'Dutch'], ['FR', 'Français', 'French'], ['DE', 'Deutsch', 'German'], ['ZH', '中文', 'Chinese'], ['JA', '日本語', 'Japanese'], ['ES', 'Español', 'Spanish'], ['RU', 'Русский', 'Russian']],
+  },
+  examples: {
+    eyebrow: 'Examples',
+    title: 'See what a short brief becomes.',
+    text: 'Example sites we made in Webgnr from a short brief. They are our own test sites, not customer sites.',
+    all: 'See all examples →',
   },
   cta: { title: 'Try it on your own business.', primary: 'Start your free 14-day trial', guides: 'Read the guides' },
 };
@@ -113,7 +121,9 @@ const nl: typeof en = {
     eyebrow: '04 · Vindbaarheid en statistieken',
     title: 'Word gevonden en zie wat werkt.',
     cards: [
+      { t: 'Zoekbasis', p: 'Je pagina’s krijgen canonieke adressen en tags voor delen op social media, en je site krijgt een sitemap en een robots-bestand. Wat je zelf toevoegt blijft staan.' },
       { t: 'Statistieken', p: 'Bezoeken, aanmeldingen en e-mailresultaten, pas nadat bezoekers toestemming geven.' },
+      { t: 'E-mailrapportage', p: 'Zie per campagne wat er is verzonden, afgeleverd, geopend en aangeklikt, met open- en klikpercentages.' },
     ],
   },
   domains: {
@@ -130,6 +140,12 @@ const nl: typeof en = {
     more: 'Lees de handleidingen →',
     alt: 'Het vertaalvenster van de editor, met een taal gekozen om de pagina naar te vertalen (Engelse weergave)',
     list: [['EN', 'English', 'Engels'], ['NL', 'Nederlands', 'Nederlands'], ['FR', 'Français', 'Frans'], ['DE', 'Deutsch', 'Duits'], ['ZH', '中文', 'Chinees'], ['JA', '日本語', 'Japans'], ['ES', 'Español', 'Spaans'], ['RU', 'Русский', 'Russisch']],
+  },
+  examples: {
+    eyebrow: 'Voorbeelden',
+    title: 'Zie wat een korte briefing wordt.',
+    text: 'Voorbeeldsites die we in Webgnr maakten vanuit een korte briefing. Het zijn onze eigen testsites, geen klantsites.',
+    all: 'Bekijk alle voorbeelden →',
   },
   cta: { title: 'Probeer het met je eigen bedrijf.', primary: 'Start je gratis proefperiode van 14 dagen', guides: 'Lees de handleidingen' },
 };

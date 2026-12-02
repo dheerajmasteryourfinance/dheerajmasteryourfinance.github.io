@@ -141,6 +141,20 @@ const check = (
     </div>
   </section>
 
+  <section data-section="inbox" id="inbox">
+    <div class="container">
+      <div class="inbox">
+        <div>
+          <h3>{t.proof.inbox.t}</h3>
+          <a href={l('/email/')}>{t.proof.inbox.link}</a>
+        </div>
+        <ul class="chiprow">
+          {t.proof.inbox.chips.map((x) => <li><span set:html={check} />{x}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section data-section="proof" id="proof">
     <div class="container">
       <div class="head-row">
@@ -186,15 +200,6 @@ const check = (
         {strip.map((site) => <ExampleCard site={site} locale={locale} size="strip" href={l('/examples/')} />)}
       </div>
 
-      <div class="inbox">
-        <div>
-          <h3>{t.proof.inbox.t}</h3>
-          <a href={l('/email/')}>{t.proof.inbox.link}</a>
-        </div>
-        <ul class="chiprow">
-          {t.proof.inbox.chips.map((x) => <li><span set:html={check} />{x}</li>)}
-        </ul>
-      </div>
     </div>
   </section>
 

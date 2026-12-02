@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { loadPage } from './helpers.js';
 
-const ORDER = ['hero', 'shot', 'problem', 'guide', 'how', 'get', 'proof', 'trust', 'faq', 'cta'];
+const ORDER = ['hero', 'shot', 'problem', 'guide', 'how', 'get', 'inbox', 'proof', 'trust', 'faq', 'cta'];
 const text = (el) => el.textContent.replace(/\s+/g, ' ').trim();
 
 const COPY = {

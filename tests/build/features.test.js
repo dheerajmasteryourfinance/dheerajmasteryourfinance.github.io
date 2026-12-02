@@ -65,7 +65,8 @@ describe.each(Object.entries(LANGS))('features page (%s)', (lang, c) => {
   });
 
   it('every image is lazy with alt, width, height and sizes', () => {
-    const imgs = [...doc.querySelectorAll('main img')];
+    // The example strip's thumbnails are decorative (alt=""): each card is a link named by its title.
+    const imgs = [...doc.querySelectorAll('main img')].filter((i) => !i.closest('.excard-strip'));
     expect(imgs.length).toBeGreaterThanOrEqual(4);
     for (const img of imgs) {
       expect(img.getAttribute('loading')).toBe('lazy');

@@ -27,7 +27,7 @@ const early = {
       submit: 'Request access',
     },
     marquee: ['Website', 'Forms', 'Newsletters', 'Your own domain', 'Follow-up emails', 'Search basics', 'Reports'],
-    examples: { eyebrow: 'Examples', title: 'What other owners build.', text: 'Example sites for small businesses, made in Webgnr from a short brief.' },
+    examples: { eyebrow: 'Examples', title: 'Example sites made in Webgnr.', text: 'Our own test sites, built from a short brief. They are not customer sites.' },
     next: {
       eyebrow: 'What happens next',
       title: 'Three steps to your first site.',
@@ -69,7 +69,7 @@ const early = {
       submit: 'Aanvraag versturen',
     },
     marquee: ['Website', 'Formulieren', 'Nieuwsbrieven', 'Eigen domein', 'Vervolgmails', 'Zoekbasis', 'Statistieken'],
-    examples: { eyebrow: 'Voorbeelden', title: 'Dit bouwen andere ondernemers.', text: 'Voorbeeldsites uit het mkb, gemaakt in Webgnr vanuit een korte briefing.' },
+    examples: { eyebrow: 'Voorbeelden', title: 'Voorbeeldsites, gemaakt in Webgnr.', text: 'Onze eigen testsites, gemaakt vanuit een korte briefing. Het zijn geen klantsites.' },
     next: {
       eyebrow: 'Wat er daarna gebeurt',
       title: 'Drie stappen naar je eerste site.',
@@ -106,7 +106,7 @@ const company = {
         { t: 'Consent first', p: 'People only get email they asked for, and can leave in one click.' },
       ],
     },
-    examples: { eyebrow: 'Examples', title: 'What other owners build.', text: 'Example sites for small businesses, made in Webgnr from a short brief.' },
+    examples: { eyebrow: 'Examples', title: 'Example sites made in Webgnr.', text: 'Our own test sites, built from a short brief. They are not customer sites.' },
     contact: {
       eyebrow: 'Contact',
       title: 'Talk to a person.',
@@ -144,7 +144,7 @@ const company = {
         { t: 'Toestemming eerst', p: 'Mensen krijgen alleen e-mail waar ze om vroegen en kunnen zich altijd uitschrijven.' },
       ],
     },
-    examples: { eyebrow: 'Voorbeelden', title: 'Dit bouwen andere ondernemers.', text: 'Voorbeeldsites uit het mkb, gemaakt in Webgnr vanuit een korte briefing.' },
+    examples: { eyebrow: 'Voorbeelden', title: 'Voorbeeldsites, gemaakt in Webgnr.', text: 'Onze eigen testsites, gemaakt vanuit een korte briefing. Het zijn geen klantsites.' },
     contact: {
       eyebrow: 'Contact',
       title: 'Praat met een mens.',

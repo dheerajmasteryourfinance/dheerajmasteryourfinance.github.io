@@ -8,6 +8,7 @@ import { langLabel, type ExampleSite } from '../lib/examples.ts';
 interface Props { site: ExampleSite; locale: Locale; size?: 'grid' | 'strip'; href?: string }
 const { site, locale, size = 'grid', href } = Astro.props;
 const Tag = size === 'strip' && href ? 'a' : 'div';
+const exLabel = locale === 'nl' ? 'Voorbeeldsite' : 'Example site';
 const quote = site.headline ? `“${site.headline}”` : '';
 ---
 <Tag
@@ -30,6 +31,7 @@ const quote = site.headline ? `“${site.headline}”` : '';
       <div class="excard-tags">
         <span class="tag-trade">{site.trade[locale]}</span>
         <span class="tag-lang">{langLabel(site, locale)}</span>
+        <span class="tag-lang">{exLabel}</span>
       </div>
       <h3 class="card-title">{site.name}</h3>
       {quote && <p class="excard-quote">{quote}</p>}
@@ -40,6 +42,7 @@ const quote = site.headline ? `“${site.headline}”` : '';
         <span class="card-title">{site.name}</span>
         <span class="tag-lang">{site.trade[locale]}</span>
       </div>
+      <span class="tag-lang excard-example">{exLabel}</span>
       {quote && <p class="excard-quote">{quote}</p>}
     </>
   )}
@@ -61,6 +64,7 @@ const quote = site.headline ? `“${site.headline}”` : '';
   h3.card-title { font-size: 1.25rem; margin: 10px 0 0; letter-spacing: -0.02em; }
   .excard-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 12px; }
   .excard-row .card-title { font-weight: 700; font-size: 1rem; }
+  .excard-example { align-self: flex-start; margin-top: 8px; }
   .excard-quote { margin: 4px 0 0; font-size: .875rem; line-height: 1.5; color: var(--muted); }
   .excard-strip .excard-quote { font-size: .8125rem; line-height: 1.45; }
 </style>

@@ -89,7 +89,7 @@ const en = {
     tags: ['Generated in minutes', 'Dutch copy', 'Works on phones'],
     altDesktop: 'The GreenLeaf Bakery website on a desktop screen, opening on the problem it solves for its customers',
     altPhone: 'The GreenLeaf Bakery website on a phone, with its headline and order button',
-    stripTitle: 'Examples from small businesses, made in Webgnr',
+    stripTitle: 'Example sites made in Webgnr, not customer sites',
     inbox: { t: 'Built to respect the inbox.', link: 'Got an email from us? Here is why →', chips: ['Double opt-in (optional)', 'Easy unsubscribe', 'Verified senders', 'Suppression lists'] },
   },
   faq: {
@@ -193,7 +193,7 @@ const nl: typeof en = {
     tags: ['In minuten gemaakt', 'Nederlandse tekst', 'Werkt op telefoons'],
     altDesktop: 'De website van GreenLeaf Bakery op een computerscherm, openend met het probleem dat de bakkerij voor klanten oplost',
     altPhone: 'De website van GreenLeaf Bakery op een telefoon, met de kop en de bestelknop',
-    stripTitle: 'Voorbeelden uit het mkb, gemaakt in Webgnr',
+    stripTitle: 'Voorbeeldsites gemaakt in Webgnr, geen klantsites',
     inbox: { t: 'Gebouwd met respect voor de inbox.', link: 'E-mail van ons ontvangen? Zo zit het →', chips: ['Double opt-in (optioneel)', 'Makkelijk uitschrijven', 'Geverifieerde afzenders', 'Blokkadelijsten'] },
   },
   faq: {
