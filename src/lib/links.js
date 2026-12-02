@@ -1,9 +1,8 @@
 // App destinations (the Webgnr app).
 export const APP_LOGIN = 'https://app.website-generator.nl/login';
-// Free 14-day trial: straight to the app's sign-up page.
-export const APP_REGISTER = 'https://app.website-generator.nl/register';
 export const APP_HOME = 'https://app.website-generator.nl/';
 
-// Registration in the app is invite-only, so the primary CTA goes to our own
-// early-access page instead of the app's register page.
+// Registration in the app is invite-only (checked 2026-12-02: signup-config open=false), so every
+// primary call to action goes to our own early-access page, never to the app's register page.
+// When sign-up opens, add the register URL back here and point the primary buttons at it.
 export const EARLY_ACCESS = '/early-access/';

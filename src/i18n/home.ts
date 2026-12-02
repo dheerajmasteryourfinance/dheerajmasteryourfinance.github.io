@@ -4,7 +4,7 @@
 
 const en = {
   title: 'Webgnr: get found, get signed up, follow up',
-  description: 'Describe your business and Webgnr builds your brand story, a website that tells it, and forms and email to follow up. Start free for 14 days.',
+  description: 'Describe your business and Webgnr builds your brand story, a website that tells it, and forms and email to follow up. Request early access.',
   announce: { text: 'New: automated email sequences for every site.', link: 'Read the guide' },
   hero: {
     switchLabel: 'Who are you building for',
@@ -14,14 +14,12 @@ const en = {
     h1Agency: ['Ship client sites faster.', 'Send email as the client.'],
     ledeBusiness: 'Describe your business and get your brand story, a website that tells it, and forms and email ready to go. No designer, no developer, no extra tools.',
     ledeAgency: 'Generate, edit and publish for every client from one account. Each client keeps their own domain, sender identity, audience and reports.',
-    cta: 'Start your free 14-day trial',
-    requestLead: 'Not ready yet?',
-    requestLink: 'Request early access',
+    cta: 'Request early access',
     example: 'See an example',
     benefits: [
       { t: 'Your brand story, written for you', p: 'Answer a few questions in your own words. Webgnr turns them into your brand story and a website built around it.' },
       { t: 'AI that designs and writes', p: 'Change your site, translate it and draft campaigns by asking in plain words.' },
-      { t: 'Start free, grow at fair rates', p: 'Try it free for 14 days. Choose a plan when you are ready.' },
+      { t: 'Early access, with a person to help', p: 'We open Webgnr to a few businesses at a time and help you get your first site live.' },
     ],
   },
   shot: {
@@ -108,7 +106,7 @@ const en = {
 
 const nl: typeof en = {
   title: 'Webgnr: word gevonden, krijg aanmeldingen, volg op',
-  description: 'Beschrijf je bedrijf en Webgnr bouwt je merkverhaal, een website die het vertelt en formulieren en e-mail om op te volgen. Start 14 dagen gratis.',
+  description: 'Beschrijf je bedrijf en Webgnr bouwt je merkverhaal, een website die het vertelt en formulieren en e-mail om op te volgen. Vraag vroege toegang aan.',
   announce: { text: 'Nieuw: automatische follow-upmails voor elke site.', link: 'Lees de handleiding' },
   hero: {
     switchLabel: 'Voor wie bouw je',
@@ -118,14 +116,12 @@ const nl: typeof en = {
     h1Agency: ['Lever klantsites sneller op.', 'Mail namens je klant.'],
     ledeBusiness: 'Beschrijf je bedrijf en krijg je merkverhaal, een website die het vertelt en formulieren en e-mail die klaarstaan. Geen ontwerper, geen ontwikkelaar, geen gedoe.',
     ledeAgency: 'Maak, bewerk en publiceer voor al je klanten vanuit één account. Elke klant houdt een eigen domein, afzender, publiek en rapportage.',
-    cta: 'Start je gratis proefperiode van 14 dagen',
-    requestLead: 'Nog niet zover?',
-    requestLink: 'Vraag vroege toegang aan',
+    cta: 'Vraag vroege toegang aan',
     example: 'Bekijk een voorbeeld',
     benefits: [
       { t: 'Je merkverhaal, voor je geschreven', p: 'Beantwoord een paar vragen in je eigen woorden. Webgnr maakt er je merkverhaal van en een website eromheen.' },
       { t: 'AI die ontwerpt en schrijft', p: 'Pas je site aan, vertaal hem en laat campagnes opstellen door het gewoon te vragen.' },
-      { t: 'Gratis starten, groeien tegen eerlijke tarieven', p: 'Probeer 14 dagen gratis. Kies een abonnement als je eraan toe bent.' },
+      { t: 'Vroege toegang, met een mens die helpt', p: 'We openen Webgnr voor een paar bedrijven tegelijk en helpen je je eerste site live te krijgen.' },
     ],
   },
   shot: {

@@ -19,24 +19,30 @@ describe('brand name', () => {
   });
 });
 
-describe('free 14-day trial', () => {
-  it.each(allRoutes())('%s has a header button that starts the trial in the app', (route) => {
+describe('early access is the only call to action', () => {
+  // The app's sign-up is closed (invite-only), so no page may send visitors to its register page.
+  const early = (route) => (route.startsWith('/nl/') ? '/nl/early-access/' : '/early-access/');
+
+  it.each(allRoutes())('%s has a header button that goes to early access', (route) => {
     const links = [...loadPage(route).querySelectorAll('header.site-nav a.nav-cta')];
     expect(links).toHaveLength(1);
-    expect(links[0].getAttribute('href')).toBe(REG);
+    expect(links[0].getAttribute('href')).toBe(early(route));
   });
 
-  it.each([['/', 'Start your free 14-day trial', 'free for 14 days'], ['/nl/', 'Start je gratis proefperiode van 14 dagen', '14 dagen gratis']])('%s hero leads with the trial', (route, label, chip) => {
+  it.each([['/', 'Request early access'], ['/nl/', 'Vraag vroege toegang aan']])('%s hero leads with early access', (route, label) => {
     const hero = loadPage(route).querySelector('main > section[data-section="hero"]');
     const a = [...hero.querySelectorAll('a')].find((x) => text(x) === label);
-    expect(a.getAttribute('href')).toBe(REG);
-    expect(text(hero)).toContain(chip);
+    expect(a.getAttribute('href')).toBe(early(route));
   });
 
-  it('the early-access page still offers the trial and keeps the request form', () => {
-    const doc = loadPage('/early-access/');
-    expect(doc.querySelector('main a[href="' + REG + '"]')).toBeTruthy();
-    expect(doc.querySelector('main form[method="post"]')).toBeTruthy();
+  it.each(allRoutes())('%s never links to the app sign-up or promises a trial', (route) => {
+    const doc = loadPage(route);
+    expect(doc.querySelector('a[href="' + REG + '"]')).toBeNull();
+    expect(text(doc.querySelector('main'))).not.toMatch(/free 14-day trial|14-day trial|proefperiode van 14 dagen|free for 14 days|14 dagen gratis/i);
+  });
+
+  it('the early-access page keeps the request form', () => {
+    expect(loadPage('/early-access/').querySelector('main form[method="post"]')).toBeTruthy();
   });
 });
 
@@ -53,8 +59,8 @@ describe('brand story is a core value', () => {
 
 describe('hero shows the three advantages', () => {
   const TITLES = {
-    '/': ['Your brand story, written for you', 'AI that designs and writes', 'Start free, grow at fair rates'],
-    '/nl/': ['Je merkverhaal, voor je geschreven', 'AI die ontwerpt en schrijft', 'Gratis starten, groeien tegen eerlijke tarieven'],
+    '/': ['Your brand story, written for you', 'AI that designs and writes', 'Early access, with a person to help'],
+    '/nl/': ['Je merkverhaal, voor je geschreven', 'AI die ontwerpt en schrijft', 'Vroege toegang, met een mens die helpt'],
   };
   it.each(Object.entries(TITLES))('%s: three benefits, in order, each with a one-line explanation', (route, titles) => {
     const hero = loadPage(route).querySelector('main > section[data-section="hero"]');
@@ -65,7 +71,7 @@ describe('hero shows the three advantages', () => {
     for (const li of items) expect(text(li.querySelector('p')).length).toBeGreaterThan(30);
   });
 
-  it('promises no prices and no "free forever" (only the 14-day trial exists today)', () => {
+  it('promises no prices and no "free forever"', () => {
     for (const route of ['/', '/nl/']) {
       const hero = text(loadPage(route).querySelector('main > section[data-section="hero"]')).toLowerCase();
       expect(hero).not.toMatch(/€|\$|per month|per maand|forever|voor altijd/);

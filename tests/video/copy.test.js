@@ -14,9 +14,9 @@ test('no empty strings', () => {
   }
 });
 
-test('end CTA matches the site trial button', () => {
-  expect(en.end.cta).toBe('Start your free 14-day trial');
-  expect(nl.end.cta).toBe('Start je gratis proefperiode van 14 dagen');
+test('end CTA matches the site early-access button', () => {
+  expect(en.end.cta).toBe('Request early access');
+  expect(nl.end.cta).toBe('Vraag vroege toegang aan');
 });
 
 test('triad matches the hero H1', () => {

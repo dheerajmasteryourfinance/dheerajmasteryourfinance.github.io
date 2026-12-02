@@ -109,12 +109,12 @@ describe('Dutch copy', () => {
     expect(hits).toEqual([]);
   });
 
-  it('every Dutch page has the Dutch free-trial CTA in the nav, linking to the app sign-up', () => {
+  it('every Dutch page has the Dutch early-access CTA in the nav, linking to the Dutch early-access page', () => {
     for (const r of nl) {
       const nav = loadPage(r).querySelector('header.site-nav');
-      const ctas = [...nav.querySelectorAll('a')].filter((a) => text(a) === 'Start gratis proefperiode');
+      const ctas = [...nav.querySelectorAll('a')].filter((a) => text(a) === 'Vraag vroege toegang aan');
       expect(ctas, r).toHaveLength(1);
-      expect(ctas[0].getAttribute('href')).toBe('https://app.website-generator.nl/register');
+      expect(ctas[0].getAttribute('href')).toBe('/nl/early-access/');
     }
   });
 

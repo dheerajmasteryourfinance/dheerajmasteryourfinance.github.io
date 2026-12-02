@@ -4,12 +4,12 @@ import type { Locale } from './index.ts';
 export const MOTION: Record<Locale, { chips: [string, string, string]; sticky: string; stickyCta: string }> = {
   en: {
     chips: ['New form entry', 'Email sent', 'Site published'],
-    sticky: 'Try Webgnr free for 14 days',
-    stickyCta: 'Start free trial',
+    sticky: 'Webgnr is opening to a few businesses at a time',
+    stickyCta: 'Request early access',
   },
   nl: {
     chips: ['Formulier ontvangen', 'E-mail verzonden', 'Site gepubliceerd'],
-    sticky: 'Probeer Webgnr 14 dagen gratis',
-    stickyCta: 'Start gratis proefperiode',
+    sticky: 'Webgnr opent voor een paar bedrijven tegelijk',
+    stickyCta: 'Vraag vroege toegang aan',
   },
 };

@@ -72,7 +72,7 @@ const en = {
     text: 'Example sites we made in Webgnr from a short brief. They are our own test sites, not customer sites.',
     all: 'See all examples →',
   },
-  cta: { title: 'Try it on your own business.', primary: 'Start your free 14-day trial', guides: 'Read the guides' },
+  cta: { title: 'Try it on your own business.', primary: 'Request early access', guides: 'Read the guides' },
 };
 
 const nl: typeof en = {
@@ -147,7 +147,7 @@ const nl: typeof en = {
     text: 'Voorbeeldsites die we in Webgnr maakten vanuit een korte briefing. Het zijn onze eigen testsites, geen klantsites.',
     all: 'Bekijk alle voorbeelden →',
   },
-  cta: { title: 'Probeer het met je eigen bedrijf.', primary: 'Start je gratis proefperiode van 14 dagen', guides: 'Lees de handleidingen' },
+  cta: { title: 'Probeer het met je eigen bedrijf.', primary: 'Vraag vroege toegang aan', guides: 'Lees de handleidingen' },
 };
 
 export const FEATURES = { en, nl };
